@@ -1,0 +1,592 @@
+INFO:     Started server process [12006]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:63247 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63247 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63250 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63251 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63250 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:63251 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63253 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63253 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63255 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63255 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63257 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63257 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63291 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63291 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63294 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63295 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63294 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63295 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:63297 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63297 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63299 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63299 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63301 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63301 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63303 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63303 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63306 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63307 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63306 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:63307 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63309 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63309 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63311 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63311 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63313 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63313 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63315 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63315 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63318 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63319 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63318 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:63319 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63321 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63321 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63323 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63323 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63325 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63325 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63329 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63329 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63332 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63333 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63332 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:63333 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63335 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63335 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63337 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63337 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63339 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63339 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63341 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63341 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63344 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63345 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63344 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:63345 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63347 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63347 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63349 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63349 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63351 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63351 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63353 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63353 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63356 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63357 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63356 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:63357 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63359 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63359 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63361 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63361 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63363 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63363 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63365 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63365 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63368 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63369 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63368 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:63369 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63371 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63371 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63373 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63373 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63375 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63375 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63377 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63377 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63380 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63381 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63380 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63381 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:63383 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63383 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63385 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63385 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63387 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:63387 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54640 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54640 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54639 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54673 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54673 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54726 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54726 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54729 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54730 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54729 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54730 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54732 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54732 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54734 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54734 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54736 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54736 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54739 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54739 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54742 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54743 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54742 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54743 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54745 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54745 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54747 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54747 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54749 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54749 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54752 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54752 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54755 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54756 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54755 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54756 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54758 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54758 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54760 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54760 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54762 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54762 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54776 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54776 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54779 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54780 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54779 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54780 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54782 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54782 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54784 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54784 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54786 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54786 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54788 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54788 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54791 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54792 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54791 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54792 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54794 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54794 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54796 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54796 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54798 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54798 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54802 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54802 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54805 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54806 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54805 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54806 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54808 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54808 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54810 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54810 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54812 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54812 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54814 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54814 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54817 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54818 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54817 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54818 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54820 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54820 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54822 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54822 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54824 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54824 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54826 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54826 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54829 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54830 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54829 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54830 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54832 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54832 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54834 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54834 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54836 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54836 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54927 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54927 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54930 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54931 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54930 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54931 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54933 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54933 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54935 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54935 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54937 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54937 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54944 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54944 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54947 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54948 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54947 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54948 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54950 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54950 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54952 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54952 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54954 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54954 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54956 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54956 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54959 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54960 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54959 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54960 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54962 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54962 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54964 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54964 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54966 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54966 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54968 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54968 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54971 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54972 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54971 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54972 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54974 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54974 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54976 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54976 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54978 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54978 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55045 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55045 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55048 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55049 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55048 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55049 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55051 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55051 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55053 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55053 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55055 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55055 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55057 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55057 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55060 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55061 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55060 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55061 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55063 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55063 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55065 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55065 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55067 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55067 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55119 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55120 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55119 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55120 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55355 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55354 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55354 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55355 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55390 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55391 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55391 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55390 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55488 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55488 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55491 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55492 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55491 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55492 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55494 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55494 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55496 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55496 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55498 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55498 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55500 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55500 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55503 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55504 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55503 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55504 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55506 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55506 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55508 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55508 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55510 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55510 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55512 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55512 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55515 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55516 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55515 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55516 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55518 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55518 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55520 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55520 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55522 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55522 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55578 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55578 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55581 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55582 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55581 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55582 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55584 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55584 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55586 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55586 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55588 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55588 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55590 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55590 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55593 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55594 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55593 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55594 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55596 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55596 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55598 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55598 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55600 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55600 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55602 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55602 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55605 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55606 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55605 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55606 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55608 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55608 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55610 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55610 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55612 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55612 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55614 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55614 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55617 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55618 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55617 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55618 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55620 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55620 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55622 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55622 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55624 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55624 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55626 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55626 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55629 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55630 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55629 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55630 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55632 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55632 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55634 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55634 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55636 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55636 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55638 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55638 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55641 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55642 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55641 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55642 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55644 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55644 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55646 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55646 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55648 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55648 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55650 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55650 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55653 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55654 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55653 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55654 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55656 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55656 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55658 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55658 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55660 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55660 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55662 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55662 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55665 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55666 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55665 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55666 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55668 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55668 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55670 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55670 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55672 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55672 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55721 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55721 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55724 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55725 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55724 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55725 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55727 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55727 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55729 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55729 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55731 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55731 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55733 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55733 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55736 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55737 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55736 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55737 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55739 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55739 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55741 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55741 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55743 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55743 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55745 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55745 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55748 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55749 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55748 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55749 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55751 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55751 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55753 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55753 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55755 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55755 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55757 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55757 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55760 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55761 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55760 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55761 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55763 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55763 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55765 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55765 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55767 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55767 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55770 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55770 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55773 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55774 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55773 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55774 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55776 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55776 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55778 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55778 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55780 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55780 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55939 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55939 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55942 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55943 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55942 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55943 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55945 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55945 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55947 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55947 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55949 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55949 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55951 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55951 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55954 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55955 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55954 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55955 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55957 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55957 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55959 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55959 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55961 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55961 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55965 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55965 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55968 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55969 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55968 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55969 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:55971 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55971 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55973 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55973 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55975 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55975 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56071 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56072 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56072 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56071 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58680 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58681 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58680 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58681 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59477 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59478 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59477 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59478 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63803 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63802 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63803 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63802 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54887 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54888 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54887 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60930 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60931 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60930 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60931 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64406 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64405 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64406 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64405 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64405 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64406 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64405 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64406 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51471 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51472 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51471 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51472 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51915 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51916 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51915 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51916 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53597 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53598 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53597 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53598 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64058 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64059 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64058 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64059 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54865 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54866 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54865 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54866 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58649 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58650 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58649 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58650 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65160 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65161 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65160 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65161 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49609 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49610 - "GET /summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49609 - "GET /expenses HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49610 - "GET /summary HTTP/1.1" 200 OK

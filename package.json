@@ -1,0 +1,7 @@
+{
+  "name": "expense-tracker-workspace",
+  "private": true,
+  "scripts": {
+    "start": "./run.sh"
+  }
+}
